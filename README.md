@@ -1,1 +1,1 @@
-Read for a challenge.
+Ready for a challenge.
